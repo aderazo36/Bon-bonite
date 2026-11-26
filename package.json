@@ -1,21 +1,20 @@
 {
-  "name": "proyecto-base-playwright-pom-bdd",
-  "version": "1.0.0",
-  "description": "Proyecto base de automatización con playwright",
-  "main": "index.js",
+  "name": "sana-bon-bonite-e2e",
+  "version": "2.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "description": "Pruebas E2E mantenibles para Bon-bonite con Playwright y TypeScript",
   "scripts": {
-    "test": "cucumber-js test"
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
-    "@cucumber/cucumber": "^9.6.0",
-    "@playwright/test": "^1.45.0",
-    "@types/node": "^20.6.2",
-    "ts-node": "^10.9.1"
+    "@playwright/test": "1.65.1",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.3"
   },
-  "dependencies": {
-    "xlsx": "^0.18.5"
-  }
+  "engines": { "node": ">=22.0.0" }
 }
